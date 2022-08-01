@@ -27,8 +27,7 @@ wget -qO- git.io/superbench.sh | bash
 bash <(curl -L -s check.unlock.media)
 
 ***
-流媒体检测    https://github.com/CoiaPrant/MediaUnlock_Test
-命令：
-bash <(curl -sSL "https://github.com/CoiaPrant/MediaUnlock_Test/raw/main/check.sh")
+BBR+WRAP脚本
+bash <(curl -Lso- https://git.io/kernel.sh)
 
 常用综合脚本   wget -O jcnfbox.sh https://raw.githubusercontent.com/Netflixxp/jcnf-box/main/jcnfbox.sh && chmod +x jcnfbox.sh && clear && ./jcnfbox.sh
