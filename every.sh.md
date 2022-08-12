@@ -27,7 +27,6 @@ wget -qO- git.io/superbench.sh | bash
 bash <(curl -L -s check.unlock.media)
 
 ***
-BBR+WRAP脚本
-bash <(curl -Lso- https://git.io/kernel.sh)
-
-常用综合脚本   wget -O jcnfbox.sh https://raw.githubusercontent.com/Netflixxp/jcnf-box/main/jcnfbox.sh && chmod +x jcnfbox.sh && clear && ./jcnfbox.sh
+SWAP脚本
+wget https://www.moerats.com/usr/shell/swap.sh && bash swap.sh
+作者地址 https://www.moerats.com/archives/722/
